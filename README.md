@@ -23,3 +23,4 @@ Bar and combination charts
 Slicers/buttons
 DAX calculations
 Global Airbnb Performance Dashboard — Developed an interactive Power BI dashboard to analyze Airbnb listings, pricing, reviews, Superhost performance, and customer ratings across major global cities, enabling identification of high-performing markets, pricing patterns, and customer satisfaction trends.
+[image alt] (https://github.com/Ishu123-GIB/Airbnb-Performance-Analysis/blob/424893b55bb339cffffc144ae055a355ae4bf554/Screenshot%202026-08-24%20171216.png)
